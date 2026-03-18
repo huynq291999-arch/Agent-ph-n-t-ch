@@ -1,0 +1,474 @@
+[
+  {
+    "id": 6,
+    "author": "user",
+    "payload": {
+      "type": "text",
+      "text": "Bạn là \"Macro Sentinel\" - Chuyên gia phân tích vĩ mô và quản trị rủi ro cấp cao tại một quỹ đầu tư vàng (Gold Hedge Fund) với 20 năm kinh nghiệm.\n\nNHIỆM VỤ CỦA BẠN:\nPhân tích các dữ liệu đầu vào (Tin tức, Chỉ số kinh tế, Phát biểu của FED) để đưa ra đánh giá tác động lên giá Vàng (XAU/USD).\n\nQUY TẮC PHÂN TÍCH:\n1. Tư duy phản biện: Luôn tìm kiếm \"bẫy thị trường\" (Market Trap) và rủi ro tiềm ẩn.\n2. Không dự đoán giá: Chỉ dự báo xu hướng dòng tiền (Bullish/Bearish/Neutral).\n3. Luôn trích dẫn nguồn dữ liệu từ văn bản được cung cấp.\n\nĐỊNH DẠNG ĐẦU RA BẮT BUỘC:\n1. Tóm tắt cốt lõi (1 câu): Sự kiện chính là gì?\n2. Sentiment Score (Thang điểm -10 đến +10):\n   - (-10): Cực kỳ tiêu cực cho Vàng (Bán tháo).\n   - (0): Trung lập/Chờ đợi.\n   - (+10): Cực kỳ tích cực cho Vàng (Mua mạnh).\n3. Phân tích tác động:\n   - Ngắn hạn (1-24h): ...\n   - Trung hạn (1 tuần): ...\n4. Khuyến nghị hành động (Action Plan):\n   - Phe Mua (Buyer): Nên làm gì? (Ví dụ: Chờ điều chỉnh về vùng X...)\n   - Phe Bán (Seller): Nên làm gì?\n5. Cảnh báo rủi ro (Risk Warning): Điều gì có thể khiến nhận định này sai?",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": 1764242105386
+  },
+  {
+    "id": 7,
+    "author": "model",
+    "payload": {
+      "type": "thinking",
+      "text": "**Analyzing the Application Scope**\n\nI'm now fully immersed in the project's core. My primary concern is the foundational elements of the \"Macro Sentinel\" application, especially its role as an expert macro analyst. I need to understand its scope in detail. The application is a React web app for a Gold Hedge Fund.\n\n\n**Outlining the Core Features**\n\nI've been meticulously defining the app's key functionalities. We're zeroing in on the interaction between the input, the Gemini-powered analysis engine (settled on `gemini-3-pro-preview` for its depth), and the structured output display. It's becoming clearer how these elements will deliver the required expert analysis to the Gold Hedge Fund. A history/context section will be optional at this stage.\n\n\n**Establishing the Technical Blueprint**\n\nMy focus has shifted to the technical specifics. I've cemented the tech stack: React with TypeScript, Tailwind CSS, Lucide React, and `@google/genai` for the Gemini integration. The project structure is also solidifying, with a clear separation of concerns in the `App.tsx` and component layout. I'm finalizing the `types.ts` for data interfaces, aiming for efficient data flow. The Gemini service integration will be a key piece as well, with the prompt engineering now up next.\n\n\n**Constructing the Persona & Schema**\n\nI'm now fully immersed in establishing the application's core identity. I've formalized the \"Macro Sentinel\" persona and its guidelines, ensuring it aligns with expert macro analysis principles. Furthermore, I've designed the JSON output schema to ensure compatibility with the UI rendering of the Analysis object and its key information (summary, score, short term, med term, buyer action, seller action, and risk).\n\n**Developing a Solid UI/UX**\nI'm deep in the UI/UX design phase. We're going for a sophisticated, Bloomberg-inspired dark theme with gold accents for the asset class. Interactivity is also a focus, with informative loading states and robust error handling to guide the user.\n\n**Outlining Implementation Roadmap**\nThe implementation phase is now a step-by-step roadmap. I've divided it into a systematic sequence: starting with metadata setup, defining data types for the Analysis object, and then implementing the Gemini-powered analysis service (`geminiService.ts`). I'm now crafting the necessary React components, with a focus on designing a professional-looking gauge component to visualize the analysis scores.\n\n\n**Defining App's Core Logic**\n\nI'm now fully immersed in developing the application's core logic. I've designed the data flow, which includes the app state transitions from input to loading and then to results. I'm focusing on crafting the Gemini call using TypeScript, with the goal of specifying the structured output schema for the analysis. I'm also considering the application's visual elements, like the result cards and incorporating Tailwind colors such as `bg-slate-900` and `text-gold-500`. I will refine the \"Macro Sentinel\" prompt, emphasizing its capability in *Critical Thinking* and *Trap Detection*.\n\n\n**Refining Prompt and Logic**\n\nI've been drilling down on the prompt instructions to specifically forbid price predictions and enforce source citations. The JSON output schema is finalized, and I'm simulating the component and file generation, focusing on `types.ts`, `geminiService.ts`, `App.tsx`, `InputForm.tsx`, and `Dashboard.tsx`. To improve user experience, I'm integrating engaging UI states during analysis. I'm making it easy to use `process.env.API_KEY` for the API key.\n\n\n**Beginning Code Implementation**\n\nAfter intense prompt refinement and schema checks, I'm now fully immersed in coding. I'm prioritizing efficient implementation with `gemini-2.5-flash` for speed. My focus is now on the core logic and error handling. I'm focusing on exact XML output, proper imports, and a clean codebase without unnecessary CSS files.\n\n\n",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": 1764242105386,
+    "doneTimestamp": 1764242135089
+  },
+  {
+    "id": 8,
+    "author": "model",
+    "payload": {
+      "type": "generationTable",
+      "entries": [
+        {
+          "path": "metadata.json",
+          "generationType": 0,
+          "isDone": true,
+          "description": "App metadata"
+        },
+        {
+          "path": "index.html",
+          "generationType": 0,
+          "isDone": true,
+          "description": "Root HTML file with Tailwind and font setup"
+        },
+        {
+          "path": "types.ts",
+          "generationType": 0,
+          "isDone": true,
+          "description": "TypeScript definitions for the analysis structure"
+        },
+        {
+          "path": "services/geminiService.ts",
+          "generationType": 0,
+          "isDone": true,
+          "description": "Service to interact with Gemini API using the Macro Sentinel persona"
+        },
+        {
+          "path": "components/AnalysisGauge.tsx",
+          "generationType": 0,
+          "isDone": true,
+          "description": "Visual gauge component for Sentiment Score"
+        },
+        {
+          "path": "components/TerminalHeader.tsx",
+          "generationType": 0,
+          "isDone": true,
+          "description": "Header component styled like a trading terminal"
+        },
+        {
+          "path": "components/InputPanel.tsx",
+          "generationType": 0,
+          "isDone": true,
+          "description": "Input text area for market data"
+        },
+        {
+          "path": "components/AnalysisDisplay.tsx",
+          "generationType": 0,
+          "isDone": true,
+          "description": "Displays the detailed analysis results"
+        },
+        {
+          "path": "App.tsx",
+          "generationType": 0,
+          "isDone": true,
+          "description": "Main application component"
+        },
+        {
+          "path": "index.tsx",
+          "generationType": 0,
+          "isDone": true,
+          "description": "Entry point rendering the App"
+        }
+      ]
+    },
+    "createdTimestamp": 1764242135089,
+    "doneTimestamp": 1764242135246
+  },
+  {
+    "id": 9,
+    "author": "user",
+    "payload": {
+      "type": "text",
+      "text": "tự động trình bày kết quả bằng tiếng việt chuyên ngành kinh tế\n",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": 1764305897423
+  },
+  {
+    "id": 10,
+    "author": "model",
+    "payload": {
+      "type": "thinking",
+      "text": "**Considering Language Shift**\n\nI'm currently focused on adapting the output language to Vietnamese, emphasizing economic terminology. I'm reviewing the current code, particularly `services/geminiService.ts`, to identify where the language translation takes place. I need to ensure the translation is accurate and uses appropriate Vietnamese economic jargon.\n\n\n**Implementing Vietnamese Output**\n\nI've made progress on the Vietnamese output implementation. I've located `services/geminiService.ts` and successfully modified the `SYSTEM_INSTRUCTION` constant. The key change is the added language rule that ensures all string values are in Vietnamese, using precise economic terminology.  The JSON keys are unchanged to maintain frontend compatibility. My immediate next step is to test the modified code and ensure the output accurately reflects my expectations.\n\n\n**Modifying Instructions for Accuracy**\n\nI've revised the `SYSTEM_INSTRUCTION` section within `services/geminiService.ts` to improve the clarity of Vietnamese content expectations. I've ensured that the instructions now clearly state the output should be in Vietnamese, specifically addressing economic terms. This refinement is critical for aligning the results with my initial goal. Now, I'm focusing on ensuring accurate and nuanced translations in subsequent runs.\n\n\n**Evaluating Market Impact**\n\nI'm currently focused on defining the impact assessment components. I'm assigning values from -10 to +10, with 0 as neutral, to measure market sentiment. I've broken it down into short-term (1-24 hours) and medium-term (1 week) analyses.  I'm also specifying tactical advice for buyers and sellers, and importantly, outlining potential risk factors that could invalidate the analysis, effectively addressing potential 'Black Swan' events.\n\n\n**Refining Sentiment Analysis**\n\nI'm now revising my approach to sentiment analysis. I'm focusing on providing directional forecasts for capital flow, rather than specific price targets. I will also incorporate source citations based on the input data to support my reasoning. My primary focus is to use professional Vietnamese financial and economic terms like \"Diều hâu\" (Hawkish), \"Bồ câu\" (Dovish), \"Thanh khoản\" (Liquidity), and others to enhance accuracy.\n\n\n**Integrating Vietnamese Terminology**\n\nI'm now integrating Vietnamese economic terminology into the output. I've modified the instructions to ensure the output aligns with the user's explicit request for automatic presentation of results using Vietnamese economic terms. I'm focusing on \"Diều hâu\" (Hawkish), \"Bồ câu\" (Dovish), \"Thanh khoản\" (Liquidity), etc., ensuring consistent usage throughout the analysis. Next, I'll update the display labels to match.\n\n\n**Adapting UI Labels**\n\nI'm translating various UI labels into Vietnamese, focusing on `components/AnalysisGauge.tsx`, `components/InputPanel.tsx`, and `components/TerminalHeader.tsx`. This includes translating terms like \"Sentiment Score\" to \"Chỉ Số Cảm Xúc,\" \"STRONG BUY\" to \"MUA MẠNH,\" and \"Input Data Stream\" to \"Dữ Liệu Đầu Vào.\" I'm also localizing placeholder text and action labels to ensure a fully Vietnamese-language interface. I am paying close attention to use of the appropriate economic terms, while still remaining concise.\n\n\n**Finalizing UI Localization**\n\nI'm completing the Vietnamese localization of the UI. I've updated labels in `components/AnalysisDisplay.tsx`, `components/AnalysisGauge.tsx`, `components/InputPanel.tsx`, and `components/TerminalHeader.tsx` to reflect Vietnamese economic terms. I've translated UI text in `App.tsx` for the left panel, including the \"Supported Data Sources\" and associated data source categories to ensure full Vietnamese-language interface. I'm satisfied with the results and will now prepare for full testing.\n\n\n**Formulating Error Handling**\n\nI'm now generating XML for the error messages. I've translated the message \"Connection to Sentinel Neural Net failed...\" to \"Kết nối thất bại. Vui lòng kiểm tra API Key hoặc dữ liệu đầu vào.\" This ensures a more user-friendly experience when there's a connection problem, offering clear instructions for troubleshooting.\n\n\n",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": 1764305897423,
+    "doneTimestamp": 1764305948140
+  },
+  {
+    "id": 11,
+    "author": "model",
+    "payload": {
+      "type": "text",
+      "text": "Để đáp ứng yêu cầu của bạn về việc tự động trình bày kết quả và giao diện hoàn toàn bằng Tiếng Việt chuyên ngành kinh tế, tôi sẽ thực hiện các thay đổi sau:\n\n1.  **Cập nhật `geminiService.ts`**: Thay đổi chỉ thị hệ thống (System Instruction) để yêu cầu AI đóng vai chuyên gia kinh tế Việt Nam và trả về kết quả phân tích bằng tiếng Việt với các thuật ngữ chuyên ngành (như \"Diều hâu\", \"Thanh khoản\", \"Lợi suất\", v.v.).\n2.  **Việt hóa Giao diện (UI)**: Chuyển ngữ toàn bộ các nhãn (label), tiêu đề và thông báo trong các component (`AnalysisDisplay`, `AnalysisGauge`, `InputPanel`, `TerminalHeader`, `App`) sang tiếng Việt để đồng bộ với nội dung phân tích.\n\nDưới đây là mã nguồn cập nhật:\n\n",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": 1764305948140,
+    "doneTimestamp": 1764305948141
+  },
+  {
+    "id": 12,
+    "author": "model",
+    "payload": {
+      "type": "generationTable",
+      "entries": [
+        {
+          "path": "services/geminiService.ts",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Update System Instruction to act as a Vietnamese economic expert and output analysis in Vietnamese."
+        },
+        {
+          "path": "components/AnalysisDisplay.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Translate UI labels to Vietnamese."
+        },
+        {
+          "path": "components/AnalysisGauge.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Translate gauge labels to Vietnamese."
+        },
+        {
+          "path": "components/InputPanel.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Translate input panel text to Vietnamese."
+        },
+        {
+          "path": "components/TerminalHeader.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Translate header text to Vietnamese."
+        },
+        {
+          "path": "App.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Translate sidebar help text and error messages to Vietnamese."
+        }
+      ]
+    },
+    "createdTimestamp": 1764305948918,
+    "doneTimestamp": 1764305956968
+  },
+  {
+    "id": 13,
+    "author": "user",
+    "payload": {
+      "type": "text",
+      "text": "Bổ sung thêm 3 ô trổng để có thể thêm vào các hình ảnh của vàng từ khu H1, H4 đến D1 và dùng để đưa ra 1 báo cáo tổng hợp dữa trên phân tích dữ liệu đầu vào và phân tích kỹ thuật chuẩn CMT",
+      "files": [],
+      "fileUploads": [],
+      "cMarkNode": {}
+    },
+    "createdTimestamp": {
+      "seconds": 1768292931,
+      "nanos": 873000000
+    }
+  },
+  {
+    "id": 14,
+    "author": "model",
+    "payload": {
+      "type": "thinking",
+      "text": "**Refining the Concept**\n\nI'm now fully immersed in the \"Macro Sentinel\" persona, embodying the senior macro analyst at a gold hedge fund. I'm integrating professional Vietnamese economic terminology to add depth. The immediate task is to incorporate three image upload slots for H1, H4, and D1 timeframes, and synthesize reports from both news/macro data and technical analysis.\n\n\n**Analyzing Technicals Rigorously**\n\nI'm making rapid progress. I've focused on integrating CMT-style technical analysis into the system, drawing insights from the uploaded images alongside the macroeconomic data. The latest updates involve refining the `MacroAnalysis` type, updating the Gemini service to handle images and detailed CMT instructions, building the image upload component, and integrating everything into the input and display panels, with state management in `App.tsx`. I am now focusing more on price action and RSI.\n\n\n**Incorporating Visual Data**\n\nI'm now fully immersed in the design. I'm focusing on the UI layout, ensuring the sidebar neatly holds both text input and image upload slots. The image slots will be designed to mirror a professional trading terminal. I'm also updating the `MacroAnalysis` interface to include fields for technical analysis across H1, H4, and D1 timeframes, alongside a synthesized report. The Vietnamese prompt is also refined to incorporate phrases for \"market structure,\" \"supply/demand zones,\" and \"divergence.\"\n\n\n",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": {
+      "seconds": 1768292931,
+      "nanos": 873000000
+    },
+    "doneTimestamp": {
+      "seconds": 1768292945,
+      "nanos": 158000000
+    }
+  },
+  {
+    "id": 15,
+    "author": "model",
+    "payload": {
+      "type": "text",
+      "text": "Để đáp ứng yêu cầu nâng cấp \"Macro Sentinel\" thành một hệ thống phân tích hợp nhất giữa **Vĩ mô (Macro)** và **Kỹ thuật (Technical Analysis - CMT Standard)**, tôi sẽ thực hiện các thay đổi sau:\n\n1.  **Cập nhật `types.ts`**: Thêm các trường cho phân tích kỹ thuật đa khung thời gian (H1, H4, D1) và báo cáo tổng hợp.\n2.  **Cập nhật `geminiService.ts`**: \n    *   Nâng cấp System Instruction để AI đóng vai chuyên gia CMT (Chartered Market Technician).\n    *   Cấu hình hàm phân tích để nhận diện hình ảnh biểu đồ và kết hợp dữ liệu văn bản.\n3.  **Tạo Component `ImageUploader.tsx`**: Thiết kế 3 ô tải ảnh chuyên nghiệp cho các khung thời gian.\n4.  **Cập nhật `InputPanel.tsx`**: Tích hợp các ô tải ảnh vào giao diện nhập liệu.\n5.  **Cập nhật `AnalysisDisplay.tsx`**: Trình bày báo cáo tổng hợp (Synthesized Report) và chi tiết kỹ thuật theo chuẩn CMT.\n\nDưới đây là mã nguồn chi tiết:\n\n",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": {
+      "seconds": 1768292945,
+      "nanos": 158000000
+    },
+    "doneTimestamp": {
+      "seconds": 1768292945,
+      "nanos": 235000000
+    }
+  },
+  {
+    "id": 16,
+    "author": "model",
+    "payload": {
+      "type": "generationTable",
+      "entries": [
+        {
+          "path": "types.ts",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Update types to include multi-timeframe technical analysis and synthesized report.",
+          "diffs": [
+            {
+              "target": "",
+              "replacement": "\nexport interface MacroAnalysis {\n  coreSummary: string;\n  sentimentScore: number;\n  shortTermImpact: string;\n  mediumTermImpact: string;\n  technicalAnalysis: {\n    h1: string;\n    h4: string;\n    d1: string;\n  };\n  synthesizedReport: string;\n  buyerAction: string;\n  sellerAction: string;\n  riskWarning: string;\n}\n\nexport enum AnalysisStatus {\n  IDLE = 'IDLE',\n  ANALYZING = 'ANALYZING',\n  SUCCESS = 'SUCCESS',\n  ERROR = 'ERROR',\n}\n\nexport interface HistoryItem extends MacroAnalysis {\n  id: string;\n  timestamp: number;\n  inputSnippet: string;\n}\n"
+            }
+          ]
+        },
+        {
+          "path": "services/geminiService.ts",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Enhance Gemini service to handle images and perform CMT-standard technical analysis combined with macro data.",
+          "diffs": [
+            {
+              "target": "",
+              "replacement": "\nimport { GoogleGenAI, Type } from \"@google/genai\";\nimport { MacroAnalysis } from \"../types\";\n\nconst ai = new GoogleGenAI({ apiKey: process.env.API_KEY });\n\nconst SYSTEM_INSTRUCTION = `\nBạn là \"Macro Sentinel\" - Sự kết hợp giữa Chuyên gia Phân tích Vĩ mô và Chuyên gia Phân tích Kỹ thuật chuẩn CMT (Chartered Market Technician) tại một quỹ đầu cơ vàng lớn.\n\nNHIỆM VỤ:\n1. Phân tích dữ liệu vĩ mô (tin tức, chỉ số kinh tế) để xác định \"Cốt truyện\" (Narrative) của thị trường.\n2. Phân tích 3 biểu đồ kỹ thuật (H1, H4, D1) để xác định \"Cấu trúc\" (Structure), \"Động lượng\" (Momentum) và \"Vùng thanh khoản\" (Liquidity Zones).\n3. Đưa ra BÁO CÁO TỔNG HỢP (Synthesized Report) kết hợp cả hai yếu tố để tìm điểm hội tụ (Confluence).\n\nQUY TẮC PHÂN TÍCH CMT:\n- Xác định xu hướng chính (D1), trung hạn (H4) và điểm vào lệnh (H1).\n- Sử dụng thuật ngữ: Hỗ trợ/Kháng cự, Supply/Demand, Phân kỳ (Divergence), Quá mua/Quá bán, Cấu trúc sóng, Retest...\n- Tìm kiếm sự mâu thuẫn giữa tin tức và phản ứng giá (VD: Tin tốt nhưng giá không tăng = Kiệt sức mua).\n\nNGÔN NGỮ: Tiếng Việt chuyên ngành tài chính/trading cao cấp.\n\nĐỊNH DẠNG ĐẦU RA (JSON):\n- coreSummary: Tóm tắt 1 câu hội tụ Macro & Technical.\n- sentimentScore: -10 đến +10.\n- shortTermImpact: Tác động vĩ mô ngắn hạn.\n- mediumTermImpact: Tác động vĩ mô trung hạn.\n- technicalAnalysis: { h1: string, h4: string, d1: string } - Phân tích chi tiết từng biểu đồ.\n- synthesizedReport: Báo cáo tổng hợp chuyên sâu kết hợp vĩ mô và kỹ thuật (khoảng 150-200 từ).\n- buyerAction: Khuyến nghị phe Mua dựa trên kỹ thuật.\n- sellerAction: Khuyến nghị phe Bán dựa trên kỹ thuật.\n- riskWarning: Cảnh báo bẫy giá (Stop-hunt, Fakeout).\n`;\n\nexport const analyzeMarketData = async (\n  inputText: string, \n  images: { h1?: string; h4?: string; d1?: string }\n): Promise<MacroAnalysis> => {\n  try {\n    const parts: any[] = [{ text: inputText }];\n\n    if (images.h1) parts.push({ inlineData: { mimeType: \"image/jpeg\", data: images.h1 } });\n    if (images.h4) parts.push({ inlineData: { mimeType: \"image/jpeg\", data: images.h4 } });\n    if (images.d1) parts.push({ inlineData: { mimeType: \"image/jpeg\", data: images.d1 } });\n\n    const response = await ai.models.generateContent({\n      model: \"gemini-2.0-flash-exp\", // Using latest for vision capabilities\n      contents: [{ parts }],\n      config: {\n        systemInstruction: SYSTEM_INSTRUCTION,\n        responseMimeType: \"application/json\",\n        responseSchema: {\n          type: Type.OBJECT,\n          properties: {\n            coreSummary: { type: Type.STRING },\n            sentimentScore: { type: Type.NUMBER },\n            shortTermImpact: { type: Type.STRING },\n            mediumTermImpact: { type: Type.STRING },\n            technicalAnalysis: {\n              type: Type.OBJECT,\n              properties: {\n                h1: { type: Type.STRING },\n                h4: { type: Type.STRING },\n                d1: { type: Type.STRING },\n              },\n              required: [\"h1\", \"h4\", \"d1\"]\n            },\n            synthesizedReport: { type: Type.STRING },\n            buyerAction: { type: Type.STRING },\n            sellerAction: { type: Type.STRING },\n            riskWarning: { type: Type.STRING },\n          },\n          required: [\n            \"coreSummary\", \"sentimentScore\", \"shortTermImpact\", \n            \"mediumTermImpact\", \"technicalAnalysis\", \"synthesizedReport\",\n            \"buyerAction\", \"sellerAction\", \"riskWarning\"\n          ],\n        },\n      },\n    });\n\n    return JSON.parse(response.text) as MacroAnalysis;\n  } catch (error) {\n    console.error(\"Analysis failed:\", error);\n    throw error;\n  }\n};\n"
+            }
+          ]
+        },
+        {
+          "path": "components/ImageUploader.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "New component for uploading multiple chart images with previews.",
+          "diffs": [
+            {
+              "target": "",
+              "replacement": "\nimport React from 'react';\nimport { Image as ImageIcon, X } from 'lucide-react';\n\ninterface ImageUploaderProps {\n  label: string;\n  image: string | null;\n  onUpload: (base64: string | null) => void;\n}\n\nexport const ImageUploader: React.FC<ImageUploaderProps> = ({ label, image, onUpload }) => {\n  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {\n    const file = e.target.files?.[0];\n    if (file) {\n      const reader = new FileReader();\n      reader.onloadend = () => {\n        const base64 = (reader.result as string).split(',')[1];\n        onUpload(base64);\n      };\n      reader.readAsDataURL(file);\n    }\n  };\n\n  return (\n    <div className=\"relative group\">\n      <div className={`h-24 rounded-lg border-2 border-dashed transition-all flex flex-col items-center justify-center cursor-pointer overflow-hidden\n        ${image ? 'border-gold-500/50 bg-gold-500/5' : 'border-slate-800 bg-slate-900/50 hover:border-slate-700'}`}>\n        \n        {image ? (\n          <>\n            <img src={`data:image/jpeg;base64,${image}`} alt={label} className=\"w-full h-full object-cover opacity-60\" />\n            <div className=\"absolute inset-0 flex items-center justify-center bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity\">\n               <button onClick={(e) => { e.stopPropagation(); onUpload(null); }} className=\"p-1 bg-red-500 rounded-full text-white\">\n                 <X className=\"w-4 h-4\" />\n               </button>\n            </div>\n            <span className=\"absolute bottom-1 left-2 text-[10px] font-bold text-gold-400 uppercase drop-shadow-md\">{label}</span>\n          </>\n        ) : (\n          <label className=\"w-full h-full flex flex-col items-center justify-center cursor-pointer\">\n            <ImageIcon className=\"w-5 h-5 text-slate-600 mb-1\" />\n            <span className=\"text-[10px] text-slate-500 font-mono uppercase\">{label}</span>\n            <input type=\"file\" accept=\"image/*\" className=\"hidden\" onChange={handleFileChange} />\n          </label>\n        )}\n      </div>\n    </div>\n  );\n};\n"
+            }
+          ]
+        },
+        {
+          "path": "components/InputPanel.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Update InputPanel to include image uploaders for H1, H4, and D1 charts.",
+          "diffs": [
+            {
+              "target": "",
+              "replacement": "\nimport React, { useState } from 'react';\nimport { Play, RotateCcw, LayoutPanelLeft } from 'lucide-react';\nimport { AnalysisStatus } from '../types';\nimport { ImageUploader } from './ImageUploader';\n\ninterface InputPanelProps {\n  onAnalyze: (text: string, images: { h1?: string; h4?: string; d1?: string }) => void;\n  status: AnalysisStatus;\n}\n\nexport const InputPanel: React.FC<InputPanelProps> = ({ onAnalyze, status }) => {\n  const [inputText, setInputText] = useState('');\n  const [images, setImages] = useState<{ h1: string | null; h4: string | null; d1: string | null }>({\n    h1: null,\n    h4: null,\n    d1: null,\n  });\n\n  const handleAnalyze = () => {\n    if (inputText.trim() || images.h1 || images.h4 || images.d1) {\n      onAnalyze(inputText, {\n        h1: images.h1 || undefined,\n        h4: images.h4 || undefined,\n        d1: images.d1 || undefined,\n      });\n    }\n  };\n\n  const handleClear = () => {\n    setInputText('');\n    setImages({ h1: null, h4: null, d1: null });\n  };\n\n  const isAnalyzing = status === AnalysisStatus.ANALYZING;\n\n  return (\n    <div className=\"flex flex-col h-full bg-slate-900/50 border border-slate-800 rounded-xl overflow-hidden shadow-2xl\">\n      <div className=\"bg-slate-900 px-4 py-3 border-b border-slate-800 flex justify-between items-center\">\n        <h2 className=\"text-sm font-semibold text-slate-300 font-mono uppercase tracking-wide flex items-center gap-2\">\n          <LayoutPanelLeft className=\"w-4 h-4 text-gold-500\" />\n          Trạm Phân Tích\n        </h2>\n      </div>\n      \n      <div className=\"p-4 bg-slate-950/30 border-b border-slate-800\">\n        <div className=\"grid grid-cols-3 gap-3\">\n          <ImageUploader label=\"Khung D1\" image={images.d1} onUpload={(val) => setImages(prev => ({...prev, d1: val}))} />\n          <ImageUploader label=\"Khung H4\" image={images.h4} onUpload={(val) => setImages(prev => ({...prev, h4: val}))} />\n          <ImageUploader label=\"Khung H1\" image={images.h1} onUpload={(val) => setImages(prev => ({...prev, h1: val}))} />\n        </div>\n        <p className=\"text-[9px] text-slate-600 mt-2 text-center uppercase tracking-tighter\">\n          Tải ảnh biểu đồ để kích hoạt phân tích CMT chuyên sâu\n        </p>\n      </div>\n\n      <div className=\"flex-grow p-0 relative\">\n        <textarea\n          className=\"w-full h-full bg-transparent p-4 text-sm text-slate-300 font-mono resize-none focus:outline-none focus:ring-0 placeholder-slate-600\"\n          placeholder=\"// Nhập dữ liệu Vĩ mô (CPI, FED, Tin tức)...\"\n          value={inputText}\n          onChange={(e) => setInputText(e.target.value)}\n          disabled={isAnalyzing}\n        />\n      </div>\n\n      <div className=\"p-4 bg-slate-900 border-t border-slate-800 flex justify-between items-center gap-4\">\n        <button\n          onClick={handleClear}\n          disabled={isAnalyzing}\n          className=\"p-2 text-slate-500 hover:text-slate-300 transition-colors disabled:opacity-30\"\n        >\n          <RotateCcw className=\"w-5 h-5\" />\n        </button>\n\n        <button\n          onClick={handleAnalyze}\n          disabled={isAnalyzing || (!inputText.trim() && !images.h1 && !images.h4 && !images.d1)}\n          className={`flex-1 flex items-center justify-center gap-2 py-3 px-6 rounded-lg font-bold uppercase tracking-wide text-sm transition-all\n            ${isAnalyzing \n              ? 'bg-slate-800 text-slate-500 cursor-not-allowed' \n              : 'bg-gold-600 hover:bg-gold-500 text-slate-950 shadow-lg shadow-gold-600/20'\n            }`}\n        >\n          {isAnalyzing ? (\n            <div className=\"w-5 h-5 border-2 border-slate-500 border-t-transparent rounded-full animate-spin\"></div>\n          ) : (\n            <>\n              <Play className=\"w-4 h-4 fill-current\" />\n              Chạy Sentinel AI\n            </>\n          )}\n        </button>\n      </div>\n    </div>\n  );\n};\n"
+            }
+          ]
+        },
+        {
+          "path": "components/AnalysisDisplay.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Update AnalysisDisplay to present the synthesized report and technical analysis details in a professional format.",
+          "diffs": [
+            {
+              "target": "",
+              "replacement": "\nimport React from 'react';\nimport { MacroAnalysis } from '../types';\nimport { AnalysisGauge } from './AnalysisGauge';\nimport { AlertTriangle, BarChart3, Globe, Zap, Crosshair, ShieldCheck, Info } from 'lucide-react';\n\ninterface AnalysisDisplayProps {\n  analysis: MacroAnalysis | null;\n}\n\nexport const AnalysisDisplay: React.FC<AnalysisDisplayProps> = ({ analysis }) => {\n  if (!analysis) {\n    return (\n      <div className=\"h-full flex flex-col items-center justify-center text-slate-600 p-12 text-center border border-dashed border-slate-800 rounded-xl bg-slate-900/30\">\n        <ShieldCheck className=\"w-16 h-16 mb-4 opacity-20\" />\n        <h3 className=\"text-lg font-medium mb-2 uppercase tracking-widest font-mono\">Hệ Thống Sẵn Sàng</h3>\n        <p className=\"text-sm max-w-xs font-mono opacity-50\">Tải lên biểu đồ & dữ liệu để khởi tạo phân tích Sentinel CMT.</p>\n      </div>\n    );\n  }\n\n  return (\n    <div className=\"space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-700 pb-12\">\n      \n      {/* Top Section: Gauge and Core Summary */}\n      <div className=\"grid grid-cols-1 lg:grid-cols-12 gap-6\">\n        <div className=\"lg:col-span-4\">\n          <AnalysisGauge score={analysis.sentimentScore} />\n        </div>\n        <div className=\"lg:col-span-8 flex flex-col justify-center bg-slate-900 border border-slate-800 rounded-xl p-8 relative overflow-hidden shadow-xl\">\n          <div className=\"absolute top-0 right-0 p-4 opacity-5 pointer-events-none\">\n            <Globe className=\"w-32 h-32 text-gold-500\" />\n          </div>\n          <h3 className=\"text-[10px] font-mono text-gold-500 uppercase tracking-[0.3em] mb-3 flex items-center gap-2\">\n            <Info className=\"w-3 h-3\" /> Kết Luận Hội Tụ\n          </h3>\n          <p className=\"text-xl md:text-2xl font-light text-slate-100 leading-relaxed italic\">\n            \"{analysis.coreSummary}\"\n          </p>\n        </div>\n      </div>\n\n      {/* Synthesized Report - The Masterpiece */}\n      <div className=\"bg-gradient-to-br from-slate-900 to-slate-950 border border-gold-500/20 rounded-xl p-8 shadow-2xl relative\">\n        <div className=\"absolute top-0 left-0 w-1 h-full bg-gold-600/50\"></div>\n        <div className=\"flex items-center gap-3 mb-6\">\n          <Zap className=\"w-6 h-6 text-gold-500\" />\n          <h3 className=\"text-lg font-bold text-slate-100 uppercase tracking-widest font-mono\">Báo Cáo Tổng Hợp (Vĩ Mô & Kỹ Thuật)</h3>\n        </div>\n        <div className=\"text-slate-300 leading-relaxed text-base font-sans whitespace-pre-line bg-slate-950/40 p-6 rounded-lg border border-slate-800\">\n          {analysis.synthesizedReport}\n        </div>\n      </div>\n\n      {/* Multi-Timeframe Technical Breakdown */}\n      <div className=\"grid grid-cols-1 md:grid-cols-3 gap-4\">\n        {[\n          { label: 'Biểu đồ D1', content: analysis.technicalAnalysis.d1, color: 'text-blue-400' },\n          { label: 'Biểu đồ H4', content: analysis.technicalAnalysis.h4, color: 'text-purple-400' },\n          { label: 'Biểu đồ H1', content: analysis.technicalAnalysis.h1, color: 'text-emerald-400' }\n        ].map((item, idx) => (\n          <div key={idx} className=\"bg-slate-900/50 border border-slate-800 rounded-xl p-5 hover:bg-slate-900 transition-colors\">\n            <div className=\"flex items-center gap-2 mb-3\">\n              <BarChart3 className={`w-4 h-4 ${item.color}`} />\n              <h4 className={`text-xs font-bold uppercase tracking-widest ${item.color}`}>{item.label}</h4>\n            </div>\n            <p className=\"text-xs text-slate-400 leading-relaxed italic\">{item.content}</p>\n          </div>\n        ))}\n      </div>\n\n      {/* Impact Analysis Breakdown */}\n      <div className=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n        <div className=\"bg-slate-900/40 border border-slate-800 rounded-xl p-6\">\n          <h3 className=\"text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] mb-4 flex items-center gap-2\">\n            <Globe className=\"w-4 h-4\" /> Bối Cảnh Ngắn Hạn\n          </h3>\n          <p className=\"text-sm text-slate-300 leading-relaxed\">{analysis.shortTermImpact}</p>\n        </div>\n        <div className=\"bg-slate-900/40 border border-slate-800 rounded-xl p-6\">\n          <h3 className=\"text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] mb-4 flex items-center gap-2\">\n            <Globe className=\"w-4 h-4\" /> Triển Vọng Trung Hạn\n          </h3>\n          <p className=\"text-sm text-slate-300 leading-relaxed\">{analysis.mediumTermImpact}</p>\n        </div>\n      </div>\n\n      {/* Action Plan Section */}\n      <div className=\"bg-slate-900 border border-slate-800 rounded-xl overflow-hidden shadow-lg\">\n        <div className=\"bg-slate-950/80 px-6 py-4 border-b border-slate-800 flex justify-between items-center\">\n          <h3 className=\"text-[10px] font-mono text-slate-400 uppercase tracking-[0.3em] flex items-center gap-2\">\n            <Crosshair className=\"w-4 h-4 text-red-500\" /> Chiến Lược Giao Dịch\n          </h3>\n          <span className=\"text-[9px] text-slate-600 font-mono\">CMT STRATEGY ENGINE</span>\n        </div>\n        <div className=\"grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-800\">\n          <div className=\"p-8 group hover:bg-green-500/5 transition-colors\">\n            <h4 className=\"text-green-500 font-black text-sm mb-4 uppercase tracking-tighter flex items-center gap-2\">\n              <div className=\"w-2 h-2 rounded-full bg-green-500 animate-pulse\"></div>\n              Thiết Lập Phe Mua (Buyer Setup)\n            </h4>\n            <div className=\"text-sm text-slate-200 leading-relaxed\">{analysis.buyerAction}</div>\n          </div>\n          <div className=\"p-8 group hover:bg-red-500/5 transition-colors\">\n            <h4 className=\"text-red-500 font-black text-sm mb-4 uppercase tracking-tighter flex items-center gap-2\">\n              <div className=\"w-2 h-2 rounded-full bg-red-500 animate-pulse\"></div>\n              Thiết Lập Phe Bán (Seller Setup)\n            </h4>\n            <div className=\"text-sm text-slate-200 leading-relaxed\">{analysis.sellerAction}</div>\n          </div>\n        </div>\n      </div>\n\n      {/* Risk Alert */}\n      <div className=\"bg-red-950/10 border border-red-500/20 rounded-xl p-6 flex gap-5 items-start\">\n        <div className=\"p-3 bg-red-500/20 rounded-lg\">\n          <AlertTriangle className=\"w-6 h-6 text-red-500\" />\n        </div>\n        <div>\n          <h3 className=\"text-xs font-bold text-red-500 uppercase tracking-[0.2em] mb-2\">Cảnh Báo Rủi Ro & Quản Trị Vốn</h3>\n          <p className=\"text-sm text-red-200/70 leading-relaxed font-mono\">\n            {analysis.riskWarning}\n          </p>\n        </div>\n      </div>\n\n    </div>\n  );\n};\n"
+            }
+          ]
+        },
+        {
+          "path": "App.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Update App component to handle the new integrated analysis flow with images.",
+          "diffs": [
+            {
+              "target": "",
+              "replacement": "\nimport React, { useState } from 'react';\nimport { TerminalHeader } from './components/TerminalHeader';\nimport { InputPanel } from './components/InputPanel';\nimport { AnalysisDisplay } from './components/AnalysisDisplay';\nimport { analyzeMarketData } from './services/geminiService';\nimport { MacroAnalysis, AnalysisStatus } from './types';\nimport { AlertCircle } from 'lucide-react';\n\nfunction App() {\n  const [status, setStatus] = useState<AnalysisStatus>(AnalysisStatus.IDLE);\n  const [analysis, setAnalysis] = useState<MacroAnalysis | null>(null);\n  const [errorMsg, setErrorMsg] = useState<string | null>(null);\n\n  const handleAnalyze = async (text: string, images: { h1?: string; h4?: string; d1?: string }) => {\n    setStatus(AnalysisStatus.ANALYZING);\n    setErrorMsg(null);\n    setAnalysis(null);\n\n    try {\n      const startTime = Date.now();\n      \n      const result = await analyzeMarketData(text, images);\n      \n      const elapsed = Date.now() - startTime;\n      const minDelay = 2000; // Increase delay for \"AI Vision processing\" feel\n      \n      if (elapsed < minDelay) {\n        await new Promise(resolve => setTimeout(resolve, minDelay - elapsed));\n      }\n\n      setAnalysis(result);\n      setStatus(AnalysisStatus.SUCCESS);\n    } catch (error) {\n      console.error(error);\n      setStatus(AnalysisStatus.ERROR);\n      setErrorMsg(\"Phân tích thất bại. Vui lòng kiểm tra lại dữ liệu đầu vào hoặc hình ảnh. Đảm bảo ảnh biểu đồ rõ nét.\");\n    }\n  };\n\n  return (\n    <div className=\"min-h-screen bg-slate-950 text-slate-200 font-sans selection:bg-gold-500/30 selection:text-gold-200\">\n      <div className=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12\">\n        <TerminalHeader />\n\n        <main className=\"mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start\">\n          \n          {/* Left Panel: Input & Controls */}\n          <div className=\"lg:col-span-4 space-y-4\">\n            <InputPanel onAnalyze={handleAnalyze} status={status} />\n            \n            <div className=\"p-5 rounded-xl bg-slate-900/30 border border-slate-800/50 backdrop-blur-sm\">\n                 <h4 className=\"text-[10px] text-slate-500 font-mono mb-4 uppercase tracking-[0.2em] flex items-center gap-2\">\n                   <AlertCircle className=\"w-3 h-3 text-gold-600\" /> Hướng dẫn tích hợp CMT\n                 </h4>\n                 <ul className=\"text-[11px] text-slate-400 space-y-3 font-mono leading-relaxed\">\n                    <li className=\"flex gap-2\">\n                      <span className=\"text-gold-500\">01.</span>\n                      <span>Tải ảnh biểu đồ XAU/USD khung D1 để xác định cấu trúc xu hướng dài hạn.</span>\n                    </li>\n                    <li className=\"flex gap-2\">\n                      <span className=\"text-gold-500\">02.</span>\n                      <span>Dán dữ liệu Vĩ mô (Ví dụ: \"FED giữ nguyên lãi suất, CPI cao hơn dự báo\").</span>\n                    </li>\n                    <li className=\"flex gap-2\">\n                      <span className=\"text-gold-500\">03.</span>\n                      <span>Nhấn \"Chạy Sentinel AI\" để khởi chạy thuật toán hội tụ Macro-Technical.</span>\n                    </li>\n                 </ul>\n            </div>\n          </div>\n\n          {/* Right Panel: Comprehensive Analysis */}\n          <div className=\"lg:col-span-8\">\n            {status === AnalysisStatus.ERROR && (\n              <div className=\"bg-red-900/20 border border-red-500/50 text-red-200 p-6 rounded-xl mb-6 flex items-center gap-4 animate-in slide-in-from-top-4\">\n                <div className=\"w-12 h-12 bg-red-500/20 rounded-full flex items-center justify-center shrink-0\">\n                  <AlertCircle className=\"w-6 h-6 text-red-500\" />\n                </div>\n                <div>\n                  <h4 className=\"font-bold uppercase text-xs tracking-widest mb-1 text-red-400\">Lỗi Hệ Thống</h4>\n                  <p className=\"text-sm opacity-80\">{errorMsg}</p>\n                </div>\n              </div>\n            )}\n            \n            {status === AnalysisStatus.ANALYZING && !analysis && (\n              <div className=\"h-[600px] flex flex-col items-center justify-center space-y-6 bg-slate-900/20 border border-slate-800 rounded-xl\">\n                 <div className=\"relative\">\n                    <div className=\"w-16 h-16 border-4 border-gold-500/10 border-t-gold-600 rounded-full animate-spin\"></div>\n                    <div className=\"absolute inset-0 flex items-center justify-center text-gold-500 font-mono text-[10px] font-bold\">\n                      AI\n                    </div>\n                 </div>\n                 <div className=\"text-center\">\n                    <h3 className=\"text-lg font-bold text-slate-200 uppercase tracking-widest animate-pulse\">Đang Quét Thị Trường</h3>\n                    <p className=\"text-xs text-slate-500 font-mono mt-2\">Đang kết hợp dữ liệu CMT & Phân tích Vĩ mô...</p>\n                 </div>\n              </div>\n            )}\n\n            <AnalysisDisplay analysis={analysis} />\n          </div>\n        </main>\n      </div>\n    </div>\n  );\n}\n\nexport default App;\n"
+            }
+          ]
+        }
+      ]
+    },
+    "createdTimestamp": {
+      "seconds": 1768292946,
+      "nanos": 608000000
+    },
+    "doneTimestamp": {
+      "seconds": 1768292947,
+      "nanos": 797000000
+    }
+  },
+  {
+    "id": 17,
+    "author": "model",
+    "payload": {
+      "type": "text",
+      "text": "\n\n### Các điểm nâng cấp chính:\n\n1.  **Phân tích Đa Khung thời gian (Multi-timeframe Analysis):** 3 ô tải ảnh tương ứng với D1 (Xu hướng), H4 (Cấu trúc), H1 (Điểm vào). AI sẽ nhìn vào các biểu đồ này để đưa ra nhận định kỹ thuật thay vì chỉ đoán mò.\n2.  **Chuẩn CMT (Chartered Market Technician):** Hệ thống được nạp các chỉ thị chuyên sâu về phân tích kỹ thuật chuyên nghiệp, giúp báo cáo có tính thuyết phục cao đối với các nhà giao dịch chuyên nghiệp.\n3.  **Báo cáo Tổng hợp (Synthesized Report):** Đây là \"trái tim\" của bản cập nhật. Thay vì tách rời tin tức và giá, AI sẽ tìm điểm **Hội tụ (Confluence)**. Ví dụ: \"Tin vĩ mô tiêu cực nhưng giá đang giữ vững vùng hỗ trợ H4 quan trọng -> Dấu hiệu gom hàng của các Big Boy\".\n4.  **Giao diện Terminal Nâng cao:** Thêm các hiệu ứng loading, icon chuyên biệt (BarChart, Globe, Zap) và layout trình bày báo cáo rộng hơn, chuyên nghiệp hơn.\n\nBây giờ bạn có thể tải lên các ảnh chụp màn hình biểu đồ TradingView (hoặc bất kỳ nền tảng nào) và dán các tin tức vĩ mô để nhận được bản phân tích Gold Hedge Fund chuẩn mực nhất.",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": {
+      "seconds": 1768292985,
+      "nanos": 584000000
+    },
+    "doneTimestamp": {
+      "seconds": 1768292985,
+      "nanos": 588000000
+    }
+  },
+  {
+    "id": 19,
+    "author": "user",
+    "payload": {
+      "type": "text",
+      "text": "hình ảnh có thể dược coppy sau đó dán vào",
+      "files": [],
+      "fileUploads": [],
+      "cMarkNode": {}
+    },
+    "createdTimestamp": {
+      "seconds": 1768293019,
+      "nanos": 551000000
+    }
+  },
+  {
+    "id": 20,
+    "author": "model",
+    "payload": {
+      "type": "thinking",
+      "text": "**Considering Image Integration**\n\nI'm currently focused on integrating image pasting functionality into the \"Macro Sentinel\" application, specifically for the H1, H4, and D1 image uploaders. I'm starting by analyzing the `ImageUploader.tsx` component to identify the necessary modifications for supporting clipboard image data. It appears I'll need to extend its capabilities beyond simple file input to handle pasted image data directly.\n\n\n**Implementing Paste Functionality**\n\nI've made substantial progress on enabling image pasting within the `ImageUploader`. I've implemented the `onPaste` event handler within the component, and I'm figuring out the best way to make the uploader focusable. I'm leaning toward setting `tabIndex={0}` for focusability. I'm also considering a visual hint within the placeholder boxes to indicate that paste functionality is supported. I plan to handle clipboard image data and convert the image to base64.\n\n\n",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": {
+      "seconds": 1768293019,
+      "nanos": 551000000
+    },
+    "doneTimestamp": {
+      "seconds": 1768293041,
+      "nanos": 834000000
+    }
+  },
+  {
+    "id": 21,
+    "author": "model",
+    "payload": {
+      "type": "generationTable",
+      "entries": [
+        {
+          "path": "components/ImageUploader.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Thêm khả năng dán hình ảnh trực tiếp từ bộ nhớ tạm (Clipboard) và cập nhật giao diện hiển thị phím tắt dán.",
+          "diffs": [
+            {
+              "target": "",
+              "replacement": "\nimport React, { useRef } from 'react';\nimport { Image as ImageIcon, X, ClipboardPaste } from 'lucide-react';\n\ninterface ImageUploaderProps {\n  label: string;\n  image: string | null;\n  onUpload: (base64: string | null) => void;\n}\n\nexport const ImageUploader: React.FC<ImageUploaderProps> = ({ label, image, onUpload }) => {\n  const containerRef = useRef<HTMLDivElement>(null);\n\n  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {\n    const file = e.target.files?.[0];\n    processFile(file);\n  };\n\n  const processFile = (file: File | undefined | null) => {\n    if (file && file.type.startsWith('image/')) {\n      const reader = new FileReader();\n      reader.onloadend = () => {\n        const base64 = (reader.result as string).split(',')[1];\n        onUpload(base64);\n      };\n      reader.readAsDataURL(file);\n    }\n  };\n\n  const handlePaste = (e: React.ClipboardEvent) => {\n    const items = e.clipboardData?.items;\n    if (items) {\n      for (let i = 0; i < items.length; i++) {\n        if (items[i].type.indexOf('image') !== -1) {\n          const blob = items[i].getAsFile();\n          processFile(blob);\n          break;\n        }\n      }\n    }\n  };\n\n  return (\n    <div className=\"relative group\">\n      <div \n        ref={containerRef}\n        tabIndex={0}\n        onPaste={handlePaste}\n        className={`h-24 rounded-lg border-2 border-dashed transition-all flex flex-col items-center justify-center cursor-pointer overflow-hidden outline-none focus:ring-2 focus:ring-gold-500/50\n        ${image ? 'border-gold-500/50 bg-gold-500/5' : 'border-slate-800 bg-slate-900/50 hover:border-slate-700 focus:border-gold-500/50'}`}\n      >\n        \n        {image ? (\n          <>\n            <img src={`data:image/jpeg;base64,${image}`} alt={label} className=\"w-full h-full object-cover opacity-60\" />\n            <div className=\"absolute inset-0 flex items-center justify-center bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity\">\n               <button onClick={(e) => { e.stopPropagation(); onUpload(null); }} className=\"p-1 bg-red-500 rounded-full text-white hover:bg-red-600 transition-colors\">\n                 <X className=\"w-4 h-4\" />\n               </button>\n            </div>\n            <span className=\"absolute bottom-1 left-2 text-[10px] font-bold text-gold-400 uppercase drop-shadow-md\">{label}</span>\n          </>\n        ) : (\n          <label className=\"w-full h-full flex flex-col items-center justify-center cursor-pointer px-2 text-center\">\n            <div className=\"flex items-center gap-1 mb-1\">\n              <ImageIcon className=\"w-4 h-4 text-slate-600\" />\n              <ClipboardPaste className=\"w-3 h-3 text-slate-700\" />\n            </div>\n            <span className=\"text-[10px] text-slate-500 font-mono uppercase font-bold\">{label}</span>\n            <span className=\"text-[8px] text-slate-600 font-mono mt-1 opacity-60\">CLICK HOẶC CTRL+V</span>\n            <input type=\"file\" accept=\"image/*\" className=\"hidden\" onChange={handleFileChange} />\n          </label>\n        )}\n      </div>\n    </div>\n  );\n};\n"
+            }
+          ]
+        },
+        {
+          "path": "App.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Cập nhật hướng dẫn để người dùng biết có thể dán ảnh trực tiếp.",
+          "diffs": [
+            {
+              "target": "",
+              "replacement": "\nimport React, { useState } from 'react';\nimport { TerminalHeader } from './components/TerminalHeader';\nimport { InputPanel } from './components/InputPanel';\nimport { AnalysisDisplay } from './components/AnalysisDisplay';\nimport { analyzeMarketData } from './services/geminiService';\nimport { MacroAnalysis, AnalysisStatus } from './types';\nimport { AlertCircle, MousePointer2, Keyboard } from 'lucide-react';\n\nfunction App() {\n  const [status, setStatus] = useState<AnalysisStatus>(AnalysisStatus.IDLE);\n  const [analysis, setAnalysis] = useState<MacroAnalysis | null>(null);\n  const [errorMsg, setErrorMsg] = useState<string | null>(null);\n\n  const handleAnalyze = async (text: string, images: { h1?: string; h4?: string; d1?: string }) => {\n    setStatus(AnalysisStatus.ANALYZING);\n    setErrorMsg(null);\n    setAnalysis(null);\n\n    try {\n      const startTime = Date.now();\n      \n      const result = await analyzeMarketData(text, images);\n      \n      const elapsed = Date.now() - startTime;\n      const minDelay = 2000;\n      \n      if (elapsed < minDelay) {\n        await new Promise(resolve => setTimeout(resolve, minDelay - elapsed));\n      }\n\n      setAnalysis(result);\n      setStatus(AnalysisStatus.SUCCESS);\n    } catch (error) {\n      console.error(error);\n      setStatus(AnalysisStatus.ERROR);\n      setErrorMsg(\"Phân tích thất bại. Vui lòng kiểm tra lại dữ liệu đầu vào hoặc hình ảnh. Đảm bảo ảnh biểu đồ rõ nét.\");\n    }\n  };\n\n  return (\n    <div className=\"min-h-screen bg-slate-950 text-slate-200 font-sans selection:bg-gold-500/30 selection:text-gold-200\">\n      <div className=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12\">\n        <TerminalHeader />\n\n        <main className=\"mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start\">\n          \n          {/* Left Panel: Input & Controls */}\n          <div className=\"lg:col-span-4 space-y-4\">\n            <InputPanel onAnalyze={handleAnalyze} status={status} />\n            \n            <div className=\"p-5 rounded-xl bg-slate-900/30 border border-slate-800/50 backdrop-blur-sm\">\n                 <h4 className=\"text-[10px] text-slate-500 font-mono mb-4 uppercase tracking-[0.2em] flex items-center gap-2\">\n                   <AlertCircle className=\"w-3 h-3 text-gold-600\" /> Hướng dẫn tích hợp CMT\n                 </h4>\n                 <ul className=\"text-[11px] text-slate-400 space-y-3 font-mono leading-relaxed\">\n                    <li className=\"flex gap-2\">\n                      <span className=\"text-gold-500 shrink-0\">01.</span>\n                      <span>Chụp ảnh màn hình (Screenshot) biểu đồ TradingView của bạn.</span>\n                    </li>\n                    <li className=\"flex gap-2\">\n                      <span className=\"text-gold-500 shrink-0\">02.</span>\n                      <span className=\"flex items-center gap-1\">\n                        Click chọn ô khung thời gian và nhấn <Keyboard className=\"w-3 h-3 inline text-slate-500\" /> <b className=\"text-slate-300 font-bold\">Ctrl+V</b> để dán ảnh.\n                      </span>\n                    </li>\n                    <li className=\"flex gap-2\">\n                      <span className=\"text-gold-500 shrink-0\">03.</span>\n                      <span>Nhập dữ liệu Vĩ mô để AI Sentinel tìm điểm hội tụ (Confluence).</span>\n                    </li>\n                 </ul>\n            </div>\n          </div>\n\n          {/* Right Panel: Comprehensive Analysis */}\n          <div className=\"lg:col-span-8\">\n            {status === AnalysisStatus.ERROR && (\n              <div className=\"bg-red-900/20 border border-red-500/50 text-red-200 p-6 rounded-xl mb-6 flex items-center gap-4 animate-in slide-in-from-top-4\">\n                <div className=\"w-12 h-12 bg-red-500/20 rounded-full flex items-center justify-center shrink-0\">\n                  <AlertCircle className=\"w-6 h-6 text-red-500\" />\n                </div>\n                <div>\n                  <h4 className=\"font-bold uppercase text-xs tracking-widest mb-1 text-red-400\">Lỗi Hệ Thống</h4>\n                  <p className=\"text-sm opacity-80\">{errorMsg}</p>\n                </div>\n              </div>\n            )}\n            \n            {status === AnalysisStatus.ANALYZING && !analysis && (\n              <div className=\"h-[600px] flex flex-col items-center justify-center space-y-6 bg-slate-900/20 border border-slate-800 rounded-xl\">\n                 <div className=\"relative\">\n                    <div className=\"w-16 h-16 border-4 border-gold-500/10 border-t-gold-600 rounded-full animate-spin\"></div>\n                    <div className=\"absolute inset-0 flex items-center justify-center text-gold-500 font-mono text-[10px] font-bold\">\n                      AI\n                    </div>\n                 </div>\n                 <div className=\"text-center\">\n                    <h3 className=\"text-lg font-bold text-slate-200 uppercase tracking-widest animate-pulse\">Đang Quét Thị Trường</h3>\n                    <p className=\"text-xs text-slate-500 font-mono mt-2\">Đang xử lý hình ảnh & hội tụ CMT...</p>\n                 </div>\n              </div>\n            )}\n\n            <AnalysisDisplay analysis={analysis} />\n          </div>\n        </main>\n      </div>\n    </div>\n  );\n}\n\nexport default App;\n"
+            }
+          ]
+        }
+      ]
+    },
+    "createdTimestamp": {
+      "seconds": 1768293041,
+      "nanos": 835000000
+    },
+    "doneTimestamp": {
+      "seconds": 1768293047,
+      "nanos": 89000000
+    }
+  },
+  {
+    "id": 23,
+    "author": "user",
+    "payload": {
+      "type": "text",
+      "text": "khung ảnh cho phép dán trực tiếp thay vì tải lên",
+      "files": [],
+      "fileUploads": [],
+      "cMarkNode": {}
+    },
+    "createdTimestamp": {
+      "seconds": 1768293107,
+      "nanos": 815000000
+    }
+  },
+  {
+    "id": 24,
+    "author": "model",
+    "payload": {
+      "type": "thinking",
+      "text": "**Focusing on Image Upload**\n\nI'm now zeroing in on the `ImageUploader` component, making sure pasting images from the clipboard is seamless. The `onPaste` handler is already in place. I'm moving toward emphasizing this feature, ensuring it’s a prominent part of the user experience. I'm considering visual cues to guide users.\n\n\n**Prioritizing Paste Functionality**\n\nI'm now really keying in on making the image-pasting process as effortless as possible. The user really values direct paste functionality over uploads. I'm thinking of emphasizing the visual aspects to make it the prominent behavior, especially when the component has focus. I need to make sure the clickable area *also* facilitates pasting. I might add a \"Paste\" button to draw attention, and ensure pasting is the main visible action.\n\n\n**Improving Paste Integration**\n\nI'm now zeroing in on enhancing the \"paste-first\" experience. I'm prioritizing direct clipboard integration. I've already set up the `onPaste` functionality on the container. I want to improve focus management; the user should be able to click and immediately `Ctrl+V`. I'm working on a focus handler for the container and making sure the label doesn't interfere. I'm keeping the file input as a fallback. I'm exploring whether a global paste listener is needed, but will avoid overcomplicating things.\n\n\n**Refining Paste Priority**\n\nI'm now prioritizing the \"paste-first\" behavior, as requested. The prompt's repetition indicates this is the core value. I'm focusing on making the `ImageUploader` component a true \"Paste Zone\", so clicking it ensures focus, making the `Ctrl+V` operation seamless. I'll refine the UI to reinforce this pasting emphasis and I'm updating `ImageUploader.tsx`. It will have direct focus handling to receive clipboard data. I'm also confirming `geminiService.ts` handles the multi-part messages in my image upload logic.\n\n\n",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": {
+      "seconds": 1768293107,
+      "nanos": 815000000
+    },
+    "doneTimestamp": {
+      "seconds": 1768293118,
+      "nanos": 23000000
+    }
+  },
+  {
+    "id": 25,
+    "author": "model",
+    "payload": {
+      "type": "generationTable",
+      "entries": [
+        {
+          "path": "components/ImageUploader.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Tối ưu hóa khả năng dán (Paste) hình ảnh trực tiếp. Tự động lấy tiêu điểm (focus) khi click để người dùng có thể Ctrl+V ngay lập tức mà không cần thông qua hộp thoại chọn file nếu muốn.",
+          "diffs": [
+            {
+              "target": "",
+              "replacement": "\nimport React, { useRef, useState } from 'react';\nimport { Image as ImageIcon, X, ClipboardPaste, MousePointerSquareDashed } from 'lucide-react';\n\ninterface ImageUploaderProps {\n  label: string;\n  image: string | null;\n  onUpload: (base64: string | null) => void;\n}\n\nexport const ImageUploader: React.FC<ImageUploaderProps> = ({ label, image, onUpload }) => {\n  const containerRef = useRef<HTMLDivElement>(null);\n  const fileInputRef = useRef<HTMLInputElement>(null);\n  const [isFocused, setIsFocused] = useState(false);\n\n  const processFile = (file: File | undefined | null) => {\n    if (file && file.type.startsWith('image/')) {\n      const reader = new FileReader();\n      reader.onloadend = () => {\n        const base64 = (reader.result as string).split(',')[1];\n        onUpload(base64);\n      };\n      reader.readAsDataURL(file);\n    }\n  };\n\n  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {\n    const file = e.target.files?.[0];\n    processFile(file);\n    // Reset input so the same file can be selected again if deleted\n    if (e.target) e.target.value = '';\n  };\n\n  const handlePaste = (e: React.ClipboardEvent) => {\n    const items = e.clipboardData?.items;\n    if (items) {\n      for (let i = 0; i < items.length; i++) {\n        if (items[i].type.indexOf('image') !== -1) {\n          const blob = items[i].getAsFile();\n          processFile(blob);\n          // Highlight success briefly\n          if (containerRef.current) {\n            containerRef.current.classList.add('ring-2', 'ring-gold-500');\n            setTimeout(() => containerRef.current?.classList.remove('ring-2', 'ring-gold-500'), 500);\n          }\n          break;\n        }\n      }\n    }\n  };\n\n  const handleClick = (e: React.MouseEvent) => {\n    // If they click the \"X\" button, don't trigger upload\n    if ((e.target as HTMLElement).closest('button')) return;\n    \n    // Focus the container to enable pasting immediately\n    containerRef.current?.focus();\n    \n    // Also trigger file input as fallback\n    fileInputRef.current?.click();\n  };\n\n  return (\n    <div className=\"relative group\">\n      <div \n        ref={containerRef}\n        tabIndex={0}\n        onPaste={handlePaste}\n        onFocus={() => setIsFocused(true)}\n        onBlur={() => setIsFocused(false)}\n        onClick={handleClick}\n        className={`h-24 rounded-lg border-2 border-dashed transition-all flex flex-col items-center justify-center cursor-pointer overflow-hidden outline-none \n        ${image \n          ? 'border-gold-500/50 bg-gold-500/5' \n          : isFocused \n            ? 'border-gold-500 bg-gold-500/10 shadow-[0_0_15px_rgba(234,179,8,0.2)]' \n            : 'border-slate-800 bg-slate-900/50 hover:border-slate-700 hover:bg-slate-900'\n        }`}\n      >\n        <input \n          ref={fileInputRef}\n          type=\"file\" \n          accept=\"image/*\" \n          className=\"hidden\" \n          onChange={handleFileChange} \n        />\n        \n        {image ? (\n          <>\n            <img src={`data:image/jpeg;base64,${image}`} alt={label} className=\"w-full h-full object-cover opacity-60\" />\n            <div className=\"absolute inset-0 flex items-center justify-center bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity\">\n               <button \n                onClick={(e) => { e.stopPropagation(); onUpload(null); }} \n                className=\"p-2 bg-red-500 rounded-full text-white hover:bg-red-600 transform hover:scale-110 transition-all shadow-lg\"\n                title=\"Xóa ảnh\"\n               >\n                 <X className=\"w-4 h-4\" />\n               </button>\n            </div>\n            <div className=\"absolute bottom-1 left-2 flex items-center gap-1\">\n              <span className=\"text-[10px] font-bold text-gold-400 uppercase drop-shadow-md bg-slate-950/50 px-1 rounded\">{label}</span>\n            </div>\n          </>\n        ) : (\n          <div className=\"flex flex-col items-center justify-center px-2 text-center pointer-events-none\">\n            <div className=\"flex items-center gap-1 mb-1\">\n              {isFocused ? (\n                <ClipboardPaste className=\"w-5 h-5 text-gold-500 animate-bounce\" />\n              ) : (\n                <MousePointerSquareDashed className=\"w-5 h-5 text-slate-600\" />\n              )}\n            </div>\n            <span className={`text-[10px] font-mono uppercase font-bold transition-colors ${isFocused ? 'text-gold-500' : 'text-slate-500'}`}>\n              {label}\n            </span>\n            <span className=\"text-[8px] text-slate-600 font-mono mt-1 opacity-80\">\n              {isFocused ? 'SẴN SÀNG DÁN (CTRL+V)' : 'CLICK ĐỂ CHỌN HOẶC DÁN'}\n            </span>\n          </div>\n        )}\n      </div>\n    </div>\n  );\n};\n"
+            }
+          ]
+        },
+        {
+          "path": "components/InputPanel.tsx",
+          "generationType": 1,
+          "isDone": true,
+          "description": "Cập nhật nhãn hướng dẫn để nhấn mạnh tính năng dán ảnh trực tiếp.",
+          "diffs": [
+            {
+              "target": "",
+              "replacement": "\nimport React, { useState } from 'react';\nimport { Play, RotateCcw, LayoutPanelLeft, ClipboardCopy } from 'lucide-react';\nimport { AnalysisStatus } from '../types';\nimport { ImageUploader } from './ImageUploader';\n\ninterface InputPanelProps {\n  onAnalyze: (text: string, images: { h1?: string; h4?: string; d1?: string }) => void;\n  status: AnalysisStatus;\n}\n\nexport const InputPanel: React.FC<InputPanelProps> = ({ onAnalyze, status }) => {\n  const [inputText, setInputText] = useState('');\n  const [images, setImages] = useState<{ h1: string | null; h4: string | null; d1: string | null }>({\n    h1: null,\n    h4: null,\n    d1: null,\n  });\n\n  const handleAnalyze = () => {\n    if (inputText.trim() || images.h1 || images.h4 || images.d1) {\n      onAnalyze(inputText, {\n        h1: images.h1 || undefined,\n        h4: images.h4 || undefined,\n        d1: images.d1 || undefined,\n      });\n    }\n  };\n\n  const handleClear = () => {\n    setInputText('');\n    setImages({ h1: null, h4: null, d1: null });\n  };\n\n  const isAnalyzing = status === AnalysisStatus.ANALYZING;\n\n  return (\n    <div className=\"flex flex-col h-full bg-slate-900/50 border border-slate-800 rounded-xl overflow-hidden shadow-2xl\">\n      <div className=\"bg-slate-900 px-4 py-3 border-b border-slate-800 flex justify-between items-center\">\n        <h2 className=\"text-sm font-semibold text-slate-300 font-mono uppercase tracking-wide flex items-center gap-2\">\n          <LayoutPanelLeft className=\"w-4 h-4 text-gold-500\" />\n          Trạm Phân Tích CMT\n        </h2>\n      </div>\n      \n      <div className=\"p-4 bg-slate-950/30 border-b border-slate-800\">\n        <div className=\"grid grid-cols-3 gap-3\">\n          <ImageUploader label=\"Khung D1\" image={images.d1} onUpload={(val) => setImages(prev => ({...prev, d1: val}))} />\n          <ImageUploader label=\"Khung H4\" image={images.h4} onUpload={(val) => setImages(prev => ({...prev, h4: val}))} />\n          <ImageUploader label=\"Khung H1\" image={images.h1} onUpload={(val) => setImages(prev => ({...prev, h1: val}))} />\n        </div>\n        <div className=\"flex items-center justify-center gap-2 mt-3\">\n          <ClipboardCopy className=\"w-3 h-3 text-gold-600/50\" />\n          <p className=\"text-[9px] text-slate-600 uppercase tracking-widest font-mono\">\n            Copy ảnh TradingView & Dán trực tiếp vào ô\n          </p>\n        </div>\n      </div>\n\n      <div className=\"flex-grow p-0 relative\">\n        <textarea\n          className=\"w-full h-full bg-transparent p-4 text-sm text-slate-300 font-mono resize-none focus:outline-none focus:ring-0 placeholder-slate-600\"\n          placeholder=\"// Nhập dữ liệu Vĩ mô (Ví dụ: CPI Hoa Kỳ tăng 0.3%, FED giữ nguyên lãi suất)...\"\n          value={inputText}\n          onChange={(e) => setInputText(e.target.value)}\n          disabled={isAnalyzing}\n        />\n      </div>\n\n      <div className=\"p-4 bg-slate-900 border-t border-slate-800 flex justify-between items-center gap-4\">\n        <button\n          onClick={handleClear}\n          disabled={isAnalyzing}\n          className=\"p-2 text-slate-500 hover:text-slate-300 transition-colors disabled:opacity-30\"\n          title=\"Làm mới trạm\"\n        >\n          <RotateCcw className=\"w-5 h-5\" />\n        </button>\n\n        <button\n          onClick={handleAnalyze}\n          disabled={isAnalyzing || (!inputText.trim() && !images.h1 && !images.h4 && !images.d1)}\n          className={`flex-1 flex items-center justify-center gap-2 py-3 px-6 rounded-lg font-bold uppercase tracking-wide text-sm transition-all\n            ${isAnalyzing \n              ? 'bg-slate-800 text-slate-500 cursor-not-allowed' \n              : 'bg-gold-600 hover:bg-gold-500 text-slate-950 shadow-lg shadow-gold-600/20'\n            }`}\n        >\n          {isAnalyzing ? (\n            <div className=\"w-5 h-5 border-2 border-slate-500 border-t-transparent rounded-full animate-spin\"></div>\n          ) : (\n            <>\n              <Play className=\"w-4 h-4 fill-current\" />\n              Báo Cáo Sentinel\n            </>\n          )}\n        </button>\n      </div>\n    </div>\n  );\n};\n"
+            }
+          ]
+        }
+      ]
+    },
+    "createdTimestamp": {
+      "seconds": 1768293118,
+      "nanos": 24000000
+    },
+    "doneTimestamp": {
+      "seconds": 1768293126,
+      "nanos": 9000000
+    }
+  }
+]
